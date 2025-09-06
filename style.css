@@ -1,0 +1,111 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f0f17;
+  color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  max-width: 800px;
+  padding: 20px;
+}
+
+.task-box {
+  background: #1e1e2e;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.4);
+  text-align: center;
+  transition: background 0.3s ease;
+}
+
+.task-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff4d4d;
+  margin-bottom: 15px;
+  border: 2px solid #ff4d4d;
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 8px;
+}
+
+.task-desc {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+.task-points {
+  text-align: left;
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+
+.task-points li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.dataset-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 16px;
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.dataset-link:hover {
+  transform: scale(1.1);
+  color: #ffd633;
+}
+
+button {
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #e63e3e;
+  transform: scale(1.05);
+}
+
+/* Light Theme */
+.light-mode {
+  background: #f9f9f9;
+  color: #222;
+}
+
+.light-mode .task-box {
+  background: #fff;
+}
+
+.light-mode .task-title {
+  color: #0077cc;
+  border-color: #0077cc;
+}
+
+.light-mode .dataset-link {
+  color: #0077cc;
+}
